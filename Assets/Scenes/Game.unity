@@ -299,6 +299,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   rbPlayer: {fileID: 0}
+  gameManagerScript: {fileID: 282151272}
   flyStrength: 3
 --- !u!1 &282151271
 GameObject:

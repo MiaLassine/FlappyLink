@@ -4,6 +4,7 @@ public class FlyingScript : MonoBehaviour
 {
 
     [SerializeField] private Rigidbody2D rbPlayer;
+    [SerializeField] private GameManagerScript gameManagerScript;
     public float flyStrength = 2.0f;
 
 
@@ -19,4 +20,9 @@ public class FlyingScript : MonoBehaviour
             rbPlayer.linearVelocityY = flyStrength;
         }
     } 
+
+    void OnCollisionEnter2D(Collision2D colliderInfo)
+    {
+        gameManagerScript.EndGame();
+    }
 }
