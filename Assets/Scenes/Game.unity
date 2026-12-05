@@ -758,63 +758,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!1001 &487063470
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 6838453618444386473, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_Name
-      value: Pillars
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.04713294
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.08826923
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8126115721551051578, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1115,6 +1058,7 @@ GameObject:
   - component: {fileID: 851729606}
   - component: {fileID: 851729608}
   - component: {fileID: 851729607}
+  - component: {fileID: 851729609}
   m_Layer: 5
   m_Name: Score
   m_TagString: Untagged
@@ -1138,8 +1082,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -469, y: 327}
-  m_SizeDelta: {x: 600, y: 200}
+  m_AnchoredPosition: {x: -221, y: 147}
+  m_SizeDelta: {x: 300, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &851729607
 MonoBehaviour:
@@ -1188,8 +1132,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 96
-  m_fontSizeBase: 96
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1241,6 +1185,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851729605}
   m_CullTransparentMesh: 1
+--- !u!114 &851729609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851729605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de4e29b053994734e8fcf65cb4049589, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScoreScript
+  scoreText: {fileID: 851729607}
 --- !u!1 &975765437
 GameObject:
   m_ObjectHideFlags: 0
@@ -1478,6 +1435,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1570251902}
+  - component: {fileID: 1570251903}
   m_Layer: 0
   m_Name: PillarSpawner
   m_TagString: Untagged
@@ -1500,6 +1458,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1570251903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570251900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4090d6bf80ce1cb41b890494a1b387c5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
+  spawnInterval: 1.5
+  objectToSpawn: {fileID: 6838453618444386473, guid: ddda9df8d34225345918380fa59e9a68, type: 3}
+  spawnOffSetY: 2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1511,4 +1484,3 @@ SceneRoots:
   - {fileID: 482552694}
   - {fileID: 525482696}
   - {fileID: 282151273}
-  - {fileID: 487063470}
